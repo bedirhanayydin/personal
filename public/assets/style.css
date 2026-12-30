@@ -1,0 +1,24 @@
+@font-face { font-family: Fraunces; src: url(Fraunces-600.ttf); font-weight: 600; font-display: swap; }
+:root { --bg: #f8f4ed; --card: #fff; --ink: #17313a; --muted: #55686d; --line: #e6dccb; --accent: #0f5257; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0c1719; --card: #14252a; --ink: #eef4f3; --muted: #a9babb; --line: #29393d; --accent: #86cbc6; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 12px; padding-top: 24px; flex-wrap: wrap; }
+header img { width: 44px; height: 44px; border-radius: 11px; }
+header .name { font: 600 22px Fraunces, Georgia, serif; color: var(--ink); text-decoration: none; }
+nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: var(--accent); }
+h1 { font: 600 clamp(32px, 7vw, 46px)/1.15 Fraunces, Georgia, serif; margin: 44px 0 8px; }
+h2 { font: 600 24px/1.3 Fraunces, Georgia, serif; margin: 38px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+.muted { color: var(--muted); }
+.lead { font-size: 20px; }
+.apps { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 32px 0; }
+.app { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
+.app img { width: 72px; height: 72px; border-radius: 17px; }
+.app h2 { margin-top: 12px; }
+footer { margin-top: 56px; padding-top: 20px; padding-bottom: 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
